@@ -1,0 +1,10 @@
+{
+  "name": "real-estate-portal-backend",
+  "version": "1.0.0",
+  "description": "Vanilla Node.js (no framework) REST API for the Real Estate Property Portal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}

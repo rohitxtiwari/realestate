@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "name": "Test User",
+    "email": "t@example.com",
+    "role": "buyer",
+    "salt": "1e7e91eca0c9a798b42918fe6782b8ed",
+    "hash": "34e93a505cf147e9efbbd877a9ca0e688de31ee4be3c73f498ca060d9903adbd8a8f6181ddb5d8125774300ca9016850735f3ced5fef3fcececf6213d6ee4ce8",
+    "createdAt": "2026-07-07T11:45:28.731Z"
+  },
+  {
+    "id": "2",
+    "name": "Ishpreet Singh",
+    "email": "ishpreet232sin@gmail.com",
+    "role": "agent",
+    "salt": "54df19ffa0c49c3f81b73bdd098004c2",
+    "hash": "bdd391f3fe3e9dcd97d6389dd44f01144438f716e1e86a006a29a390d5e481d537f518c12b285e424e7e66d5a78591cdeb3a9672386f8fee67b54d90a6191ce8",
+    "createdAt": "2026-07-07T12:38:35.548Z"
+  }
+]
