@@ -2,8 +2,7 @@
 // Thin wrapper around the vanilla-JS backend's REST API.
 // In dev, Vite proxies /api/* to http://localhost:4000 (see vite.config.js).
 
-const BASE = '/api';
-
+const BASE = import.meta.env.VITE_API_URL || '/api';
 async function request(path, options = {}) {
   const res = await fetch(`${BASE}${path}`, {
     headers: { 'Content-Type': 'application/json' },
